@@ -1,0 +1,15 @@
+sla:
+  b2c:
+    reaction_minutes: 30
+    to_assembly_hours: 4
+    assembly_to_delivery_days: 1
+    total_days: 2
+  delivery:
+    to_pvz_days: 5
+    pvz_storage_days: 7
+    total_days: 14
+  full_cycle_days: 16
+
+breach_buckets:
+  minutes: [15, 60]
+  days: [1, 3]
